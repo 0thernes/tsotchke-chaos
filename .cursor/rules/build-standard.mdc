@@ -1,0 +1,5 @@
+---
+description: Canonical Build Standard v1.2.0 rules for tsotchke-chaos
+alwaysApply: true
+---
+Follow `AGENTS.md`: commit straight to `main`, never add R4 banned files, never reference private repos, and verify with `node --test tests/sampler.test.mjs`.

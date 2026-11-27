@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Sampler & Model Asset Integrity Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Syntax check JS modules
+        run: |
+          node --check sampler.js
+          node --check app.js
+          node --check tools_node_test.mjs
+      - name: Run zero-dependency sampler & asset tests
+        run: node --test tests/sampler.test.mjs

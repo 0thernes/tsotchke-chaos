@@ -1,0 +1,11 @@
+# Tsotchke Diffusion: Chaos Mode (`0thernes/tsotchke-chaos`)
+
+> Static in-browser ONNX WebAssembly DDPM/DDIM diffusion demo with two ~1M-parameter UNet models (`chaos_unet.onnx`, `uncond_unet.onnx`).
+
+- [README.md](README.md): Overview, exported ONNX artifacts, and local preview instructions
+- [AGENTS.md](AGENTS.md): Canonical contributor & agent rules (Build Standard v1.2.0)
+- [CLAIMS.md](CLAIMS.md): Technical claims and falsification criteria
+- [LIMITATIONS.md](LIMITATIONS.md): Scope boundaries, external CDN dependency, and license status
+- [REPLICATION.md](REPLICATION.md): Local verification and static hosting steps
+- [SECURITY.md](SECURITY.md): Security policy
+- [CITATION.cff](CITATION.cff): Citation metadata

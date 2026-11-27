@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you reference this static ONNX browser diffusion demo, please cite it using the metadata below."
+type: software
+title: "Tsotchke Diffusion: Chaos Mode (In-Browser ONNX WebAssembly Demo)"
+version: "1.0.0"
+date-released: "2026-10-27"
+repository-code: "https://github.com/0thernes/tsotchke-chaos"
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher (0thernes, Spokane, WA, USA)"
+    email: "0_0@0thernes.art"
